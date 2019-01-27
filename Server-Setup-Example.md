@@ -38,18 +38,24 @@ Follow [DigitalOcean tutorial](https://www.digitalocean.com/community/tutorials/
 ## 4. Continuous Integration
 I connected my project with CircleCI 2.0.
 
-### Settings:
+## CircleCI 2.0 configuration
 
-BUILD SETTINGS / Environment Variables:
+#### *BUILD SETTINGS / Environment Variables*:
 
-    PROJECT_DIR /home/user/path-to-cloned-repo
+Set variables:
+
+    DEPLOY_COMMAND "<alias for dir and virtualenv> && git fetch --all && git checkout --force origin/master && poetry install"
     SSH_HOST ip-address-of-server
-    SSH_USER user
+    SSH_USER username
 
-PERMISSIONS / checkout SSH keys:
-    
-    Authorize github deploy
+Alias example:
 
-PERMISSIONS / SSH Permissions
+   alias school="source ~/.virtualenvs/school/bin/activate && cd ~/path-to-repo"
 
-    Copy private ssh key from server
+#### *PERMISSIONS / checkout SSH keys*
+
+Authorize github deploy
+
+#### *PERMISSIONS / SSH Permissions*
+
+Copy private ssh key from server
