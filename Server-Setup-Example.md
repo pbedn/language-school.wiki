@@ -17,9 +17,24 @@ My system of choice is Ubuntu 18.04 with PostgreSQL, Gunicorn and Nginx. Good, b
 ## 2. Domain
 I use domain from [Namecheap](https://www.namecheap.com). I got one for 1$/year. Only tricky part is to set DNS servers to 'Custom DNS' that direct to DigitalOcean. [Tutorial on DigitalOcean](https://www.digitalocean.com/community/tutorials/how-to-point-to-digitalocean-nameservers-from-common-domain-registrars#registrar-namecheap)
 
-In addition I created a new record A, pointing to my hostname. [Docs on DigitalOcean](https://www.digitalocean.com/docs/networking/dns/how-to/manage-records/)
+In addition I created a new record A, pointing to my hostname, and CNAME pointing to www alias [Docs on DigitalOcean](https://www.digitalocean.com/docs/networking/dns/how-to/manage-records/)
 
-## 3. Continuous Integration
+`
+CNAME www.subdomain.example.com is an alias of subdomain.example.com
+CNAME www.example.com is an alias of example.com
+ 
+A subdomain.example.com directs to <your server IP>
+A example.com directs to <your server IP>
+NS example.com directs to ns1.digitalocean.com.	
+NS example.com directs to ns2.digitalocean.com.	
+NS example.com directs to ns3.digitalocean.com.
+`
+
+## 3. SSL for domain
+Follow [DigitalOcean tutorial](https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-ubuntu-18-04)
+
+
+## 4. Continuous Integration
 I connected my project with CircleCI 2.0.
 
 ### Settings:
