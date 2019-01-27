@@ -15,7 +15,25 @@ My system of choice is Ubuntu 18.04 with PostgreSQL, Gunicorn and Nginx. Good, b
 
 
 ## 2. Domain
-My choice [Namecheap](https://www.namecheap.com). I got one for 1$/year. Only tricky part is to set dns servers to 'Custom DNS' that direct to DigitalOcean. [Tutorial on DigitalOcean](https://www.digitalocean.com/community/tutorials/how-to-point-to-digitalocean-nameservers-from-common-domain-registrars#registrar-namecheap)
+I use domain from [Namecheap](https://www.namecheap.com). I got one for 1$/year. Only tricky part is to set DNS servers to 'Custom DNS' that direct to DigitalOcean. [Tutorial on DigitalOcean](https://www.digitalocean.com/community/tutorials/how-to-point-to-digitalocean-nameservers-from-common-domain-registrars#registrar-namecheap)
 
 In addition I created a new record A, pointing to my hostname. [Docs on DigitalOcean](https://www.digitalocean.com/docs/networking/dns/how-to/manage-records/)
 
+## 3. Continuous Integration
+I connected my project with CircleCI 2.0.
+
+### Settings:
+
+*BUILD SETTINGS / Environment Variables*:
+Set variables
+
+> PROJECT_DIR /home/user/path-to-cloned-repo
+> SSH_HOST ip-address-of-server
+> SSH_USER user
+
+*PERMISSIONS / checkout SSH keys*
+Authorize github deploy
+
+*PERMISSIONS / SSH Permissions*
+Copy private ssh key from server
+    
