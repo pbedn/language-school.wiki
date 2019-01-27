@@ -19,7 +19,7 @@ I use domain from [Namecheap](https://www.namecheap.com). I got one for 1$/year.
 
 In addition I created a new record A, pointing to my hostname, and CNAME pointing to www alias [Docs on DigitalOcean](https://www.digitalocean.com/docs/networking/dns/how-to/manage-records/)
 
-`
+```
 CNAME www.subdomain.example.com is an alias of subdomain.example.com
 CNAME www.example.com is an alias of example.com
  
@@ -28,7 +28,7 @@ A example.com directs to <your server IP>
 NS example.com directs to ns1.digitalocean.com.	
 NS example.com directs to ns2.digitalocean.com.	
 NS example.com directs to ns3.digitalocean.com.
-`
+```
 
 ## 3. SSL for domain
 Follow [DigitalOcean tutorial](https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-ubuntu-18-04)
