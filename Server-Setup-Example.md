@@ -38,8 +38,6 @@ Follow [DigitalOcean tutorial](https://www.digitalocean.com/community/tutorials/
 ## 4. Continuous Integration
 I connected my project with CircleCI 2.0.
 
-## CircleCI 2.0 configuration
-
 #### *BUILD SETTINGS / Environment Variables*:
 
 Set variables:
